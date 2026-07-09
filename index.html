@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>불로중학교 2학년 영어 1학기 2차시험 | 시험 경향 및 기출 분석</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,700;1,8..60,500&display=swap');
+
+  :root{
+    --paper:#f7f5ef; --ink:#242220; --ink-soft:#615d52; --rule:#dcd4bf;
+    --navy:#283a52; --navy-deep:#1b2738; --rust:#a3461f; --sage:#4f6a52; --card:#ffffff;
+    --tagB-bg:#e3e8ee; --tagB:#283a52;
+    --tagR-bg:#f3e3d8; --tagR:#a3461f;
+    --tagG-bg:#e4ecdf; --tagG:#4f6a52;
+    --tagP-bg:#ece4ee; --tagP:#5c3d66;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:#b8b6ab;}
+  body{font-family:'Noto Sans KR',sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased;}
+
+  .page{width:210mm; min-height:297mm; margin:10mm auto; background:var(--paper); position:relative;
+    padding:18mm 17mm 16mm 17mm; box-shadow:0 4px 24px rgba(0,0,0,.28); overflow:hidden;}
+  .page::before{content:""; position:absolute; inset:8mm; border:1px solid var(--rule); pointer-events:none;}
+  .folio{position:absolute; bottom:9mm; left:0; right:0; text-align:center;
+    font-family:'Source Serif 4',serif; font-size:9.5px; letter-spacing:.18em; color:var(--ink-soft);}
+  .running{position:absolute; top:9.5mm; left:17mm; right:17mm; display:flex; justify-content:space-between;
+    align-items:baseline; font-size:8.7px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-soft);}
+  @media print{ body{background:#fff;} .page{margin:0; box-shadow:none; page-break-after:always;} }
+  h1,h2,h3,h4{font-family:'Noto Serif KR',serif; font-weight:700; margin:0;}
+
+  /* cover */
+  .cover{display:flex; flex-direction:column; height:100%;}
+  .cover-eyebrow{font-family:'Source Serif 4',serif; font-style:italic; font-size:13px; color:var(--rust); letter-spacing:.04em; margin-bottom:6mm;}
+  .cover-eyebrow span{display:inline-block; border-top:1px solid var(--rust); border-bottom:1px solid var(--rust); padding:3px 0; margin-right:8px;}
+  .cover-title{font-size:40px; line-height:1.22; color:var(--ink); margin-top:9mm;}
+  .cover-title em{font-style:normal; color:var(--navy); display:block; font-size:.58em; margin-top:4mm; font-weight:500;}
+  .cover-sub{margin-top:8mm; font-family:'Noto Serif KR',serif; font-size:14px; color:var(--ink-soft); max-width:122mm; line-height:1.9;}
+  .cover-meta{margin-top:auto; display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:1.5px solid var(--ink); padding-top:5mm;}
+  .cover-meta div{padding-right:6mm; border-right:1px solid var(--rule);}
+  .cover-meta div:last-child{border-right:none;}
+  .cover-meta .k{font-size:9px; letter-spacing:.12em; color:var(--rust); text-transform:uppercase; margin-bottom:2mm;}
+  .cover-meta .v{font-family:'Noto Serif KR',serif; font-size:13px; font-weight:600;}
+  .cover-stamp{position:absolute; top:22mm; right:18mm; width:28mm; height:28mm; border:2px solid var(--navy); border-radius:50%;
+    display:flex; align-items:center; justify-content:center; text-align:center; transform:rotate(-6deg); color:var(--navy);
+    font-family:'Noto Serif KR',serif; font-weight:700; font-size:10px; line-height:1.4; opacity:.85;}
+  .cover-numbers{position:absolute; right:17mm; bottom:42mm; text-align:right; font-family:'Source Serif 4',serif;}
+  .cover-numbers .big{font-size:60px; color:var(--ink); font-weight:600; line-height:1;}
+  .cover-numbers .lbl{font-size:10px; letter-spacing:.16em; color:var(--ink-soft); text-transform:uppercase; margin-top:2mm;}
+
+  .sec-head{margin-bottom:7mm;}
+  .sec-no{font-family:'Source Serif 4',serif; font-style:italic; color:var(--rust); font-size:12px; letter-spacing:.1em; margin-bottom:2mm;}
+  .sec-head h2{font-size:24px;}
+  .sec-head .desc{color:var(--ink-soft); font-size:12px; margin-top:2mm; line-height:1.75; max-width:150mm;}
+  .rule{height:1px; background:var(--rule); margin:5mm 0;}
+
+  .meta-table{width:100%; border-collapse:collapse; font-size:11.3px; margin-top:4mm;}
+  .meta-table th,.meta-table td{border:1px solid var(--rule); padding:3.2mm 3mm; text-align:left;}
+  .meta-table th{background:#e9e4d3; font-family:'Noto Serif KR',serif; font-weight:600; width:26mm; color:var(--navy-deep);}
+
+  .stat-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:4mm; margin-top:6mm;}
+  .stat-card{border:1px solid var(--rule); background:var(--card); padding:5mm 4mm; text-align:center;}
+  .stat-card .num{font-family:'Noto Serif KR',serif; font-size:24px; font-weight:700; color:var(--navy);}
+  .stat-card .lbl{font-size:10px; color:var(--ink-soft); margin-top:1.5mm; line-height:1.4;}
+
+  .bars{margin-top:5mm;}
+  .bar-row{display:grid; grid-template-columns:38mm 1fr 9mm; align-items:center; gap:3mm; margin-bottom:2.8mm;}
+  .bar-row .name{font-size:11.5px; font-family:'Noto Serif KR',serif; font-weight:600;}
+  .bar-track{height:5.5mm; background:#e7e1cd; position:relative; overflow:hidden;}
+  .bar-fill{height:100%; background:linear-gradient(90deg,var(--navy),var(--rust));}
+  .bar-row .count{font-size:10.5px; text-align:right; color:var(--ink-soft);}
+
+  .key-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:3mm; margin-top:5mm;}
+  .key-cell{border:1px solid var(--rule); background:var(--card); padding:3.2mm 0 2.6mm; text-align:center;}
+  .key-cell .qn{font-size:9.5px; color:var(--ink-soft); letter-spacing:.06em;}
+  .key-cell .ans{font-family:'Noto Serif KR',serif; font-weight:700; font-size:18px; color:var(--navy); margin-top:1mm;}
+
+  .qcard{margin-bottom:6mm;}
+  .qhead{display:flex; align-items:flex-start; gap:3.2mm;}
+  .qnum{flex:0 0 auto; width:8.5mm; height:8.5mm; border:1.4px solid var(--ink); display:flex; align-items:center; justify-content:center;
+    font-family:'Noto Serif KR',serif; font-weight:700; font-size:12.5px;}
+  .qbody{flex:1;}
+  .qtitle-row{display:flex; align-items:baseline; justify-content:space-between; gap:3mm;}
+  .qtopic{font-family:'Noto Serif KR',serif; font-weight:600; font-size:12.8px;}
+  .tag{display:inline-block; font-size:9.3px; padding:1.1mm 2.6mm; border-radius:9px; letter-spacing:.02em; white-space:nowrap; font-weight:600;}
+  .tag.blue{background:var(--tagB-bg); color:var(--tagB);}
+  .tag.rust{background:var(--tagR-bg); color:var(--tagR);}
+  .tag.green{background:var(--tagG-bg); color:var(--tagG);}
+  .tag.purple{background:var(--tagP-bg); color:var(--tagP);}
+  .answer-line{display:flex; align-items:center; gap:2.4mm; margin-top:2mm; font-size:11.3px;}
+  .answer-badge{font-family:'Noto Serif KR',serif; font-weight:700; color:#fff; background:var(--navy); width:6.4mm; height:6.4mm;
+    border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:11px; flex:0 0 auto;}
+  .qexp{font-size:11.2px; line-height:1.75; color:var(--ink); margin-top:2.4mm;}
+  .point{font-size:10.4px; color:var(--ink-soft); border-left:2px solid var(--rule); padding-left:2.6mm; margin-top:1.6mm; line-height:1.6;}
+  .qdivider{border-top:1px dashed var(--rule); margin:5mm 0;}
+</style>
+</head>
+<body>
+
+<!-- ===== PAGE 1 : COVER ===== -->
+<section class="page">
+  <div class="cover">
+    <div class="cover-stamp">불로중학교<br>중2 영어<br>2차시험</div>
+    <div class="cover-eyebrow"><span>2026학년도 1학기 2차시험</span></div>
+    <h1 class="cover-title">불로중 2학년 영어<br>시험 경향 및 기출 분석<em>25개 문항 전체 정답·해설</em></h1>
+    <p class="cover-sub">2026년 7월 7일(화) 3교시에 시행된 중학교 2학년 영어 2차시험 답안지를
+    바탕으로, 채점 표시를 하나하나 재확인하여 전 문항의 정답을 정리하고 출제 경향과
+    핵심 풀이 포인트를 분석했습니다.</p>
+
+    <div class="cover-numbers">
+      <div class="big">25</div>
+      <div class="lbl">Total Items</div>
+    </div>
+
+    <div class="cover-meta">
+      <div><div class="k">학교</div><div class="v">불로중학교</div></div>
+      <div><div class="k">학년·과목</div><div class="v">중학교 2학년 영어</div></div>
+      <div><div class="k">시행일</div><div class="v">2026. 07. 07.</div></div>
+      <div><div class="k">지면</div><div class="v">원본 5면</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PAGE 2 : 시험 경향 분석 ===== -->
+<section class="page">
+  <div class="running"><span>불로중 2학년 영어 기출 분석</span><span>시험 경향 분석</span></div>
+  <div class="sec-head">
+    <div class="sec-no">Chapter 01</div>
+    <h2>무엇을, 얼마나 물었나 — 시험 경향 분석</h2>
+    <p class="desc">25개 문항을 유형별로 나누어 보면, 대화문 이해와 장문 독해가 고르게
+    출제되면서도 마케팅 심리·발명 이야기 같은 실생활 소재의 장문이 배점 비중을
+    차지한 것이 특징입니다.</p>
+  </div>
+
+  <table class="meta-table">
+    <tr><th>시험명</th><td>2026학년도 1학기 2차시험 — 중학교 2학년 영어</td></tr>
+    <tr><th>출제 범위</th><td>대화문 이해·어휘·어법(수동태·관계대명사)·지칭추론·목적/주제/요약·불일치·빈칸추론</td></tr>
+    <tr><th>저작권</th><td>이 시험문제의 저작권은 불로중학교에 있습니다. 무단 전재와 복제 시 저작권법에 의거 처벌될 수 있습니다.</td></tr>
+  </table>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="num">25</div><div class="lbl">전체 문항 수</div></div>
+    <div class="stat-card"><div class="num">3</div><div class="lbl">장문 세트<br>(7~8, 13~19, 20~23)</div></div>
+    <div class="stat-card"><div class="num">4.2</div><div class="lbl">문항당 평균 배점</div></div>
+    <div class="stat-card"><div class="num">5</div><div class="lbl">최고 배점 문항<br>(8·21·23·24번)</div></div>
+  </div>
+
+  <div class="rule"></div>
+
+  <h3 style="font-size:13.5px; margin-bottom:3mm;">유형별 문항 분포</h3>
+  <div class="bars">
+    <div class="bar-row"><div class="name">독해(요지·목적·불일치 등)</div><div class="bar-track"><div class="bar-fill" style="width:64%"></div></div><div class="count">10문항</div></div>
+    <div class="bar-row"><div class="name">대화문 이해</div><div class="bar-track"><div class="bar-fill" style="width:38%"></div></div><div class="count">6문항</div></div>
+    <div class="bar-row"><div class="name">어휘(영영풀이·문맥·의미)</div><div class="bar-track"><div class="bar-fill" style="width:38%"></div></div><div class="count">6문항</div></div>
+    <div class="bar-row"><div class="name">어법(수동태·관계대명사 등)</div><div class="bar-track"><div class="bar-fill" style="width:19%"></div></div><div class="count">3문항</div></div>
+  </div>
+
+  <div class="rule"></div>
+
+  <h3 style="font-size:13.5px; margin-bottom:3mm;">이번 시험의 3대 키워드</h3>
+  <p class="qexp"><strong>① 소비자 심리 마케팅 지문의 집중 출제</strong> — Hunger
+  Marketing(한정판매), Viral Marketing(입소문 마케팅), Anchoring Effect(닻 내림
+  효과) 세 가지 개념이 20~23번에 걸쳐 하나의 긴 지문으로 묶여 출제되어, 개념을
+  정확히 구분해 두지 않으면 연쇄적으로 틀리기 쉬운 구성이었습니다.</p>
+  <p class="qexp"><strong>② 발명 이야기를 통한 인과관계 파악</strong> — 화산 폭발이
+  자전거 발명으로 이어진 이야기(7~8번), 커피포트를 확인하려던 연구자들이 웹캠을
+  발명한 이야기(13~14번)처럼, 사건의 인과관계와 순서를 정확히 따라가야 풀리는
+  문항이 여러 개 출제되었습니다.</p>
+  <p class="qexp"><strong>③ 수동태·관계대명사의 정확한 활용</strong> — 어법 문항
+  3개(3·19·25번) 모두 수동태의 정확한 형태나 관계대명사를 이용한 문장 결합을
+  묻고 있어, 단순 암기보다 문장 안에서 정확히 적용하는 능력을 확인했습니다.</p>
+
+  <div class="rule"></div>
+
+  <h3 style="font-size:13.5px; margin-bottom:3mm;">정답 한눈에 보기 (1~25)</h3>
+  <div class="key-grid">
+    <div class="key-cell"><div class="qn">Q1</div><div class="ans">⑤</div></div>
+    <div class="key-cell"><div class="qn">Q2</div><div class="ans">⑤</div></div>
+    <div class="key-cell"><div class="qn">Q3</div><div class="ans">②</div></div>
+    <div class="key-cell"><div class="qn">Q4</div><div class="ans">①</div></div>
+    <div class="key-cell"><div class="qn">Q5</div><div class="ans">②</div></div>
+    <div class="key-cell"><div class="qn">Q6</div><div class="ans">③</div></div>
+    <div class="key-cell"><div class="qn">Q7</div><div class="ans">④</div></div>
+    <div class="key-cell"><div class="qn">Q8</div><div class="ans">⑤</div></div>
+    <div class="key-cell"><div class="qn">Q9</div><div class="ans">②</div></div>
+    <div class="key-cell"><div class="qn">Q10</div><div class="ans">②</div></div>
+    <div class="key-cell"><div class="qn">Q11</div><div class="ans">⑤</div></div>
+    <div class="key-cell"><div class="qn">Q12</div><div class="ans">④</div></div>
+    <div class="key-cell"><div class="qn">Q13</div><div class="ans">④</div></div>
+    <div class="key-cell"><div class="qn">Q14</div><div class="ans">③</div></div>
+    <div class="key-cell"><div class="qn">Q15</div><div class="ans">⑤</div></div>
+    <div class="key-cell"><div class="qn">Q16</div><div class="ans">②</div></div>
+    <div class="key-cell"><div class="qn">Q17</div><div class="ans">②</div></div>
+    <div class="key-cell"><div class="qn">Q18</div><div class="ans">③</div></div>
+    <div class="key-cell"><div class="qn">Q19</div><div class="ans">①</div></div>
+    <div class="key-cell"><div class="qn">Q20</div><div class="ans">④</div></div>
+    <div class="key-cell"><div class="qn">Q21</div><div class="ans">③</div></div>
+    <div class="key-cell"><div class="qn">Q22</div><div class="ans">④</div></div>
+    <div class="key-cell"><div class="qn">Q23</div><div class="ans">②</div></div>
+    <div class="key-cell"><div class="qn">Q24</div><div class="ans">③</div></div>
+    <div class="key-cell"><div class="qn">Q25</div><div class="ans">②</div></div>
+  </div>
+
+  <div class="folio">002 — 시험 경향 분석</div>
+</section>
+
+<!-- ===== PAGE 3 : Q1-6 ===== -->
+<section class="page">
+  <div class="running"><span>불로중 2학년 영어 기출 분석</span><span>문항 1 — 6</span></div>
+  <div class="sec-head">
+    <div class="sec-no">Chapter 02</div>
+    <h2>지문 1면 · 대화문, 어법, 화이트의 발명</h2>
+    <p class="desc">축구 경기 대화, 영영풀이 어휘, 수동태 어법, 그리고 화이트(수정액)의
+    발명 이야기를 다루는 짧은 지문이 출제되었습니다.</p>
+  </div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">1</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">대화문의 내용과 일치하는 것</div><span class="tag purple">내용일치</span></div>
+    <div class="answer-line"><span class="answer-badge">⑤</span> The boy changes his mind after hearing new information.</div>
+    <p class="qexp">소년은 처음에 Reds가 이길 것이라 확신했지만, 스타 선수 윤지훈이 결장한다는
+    새로운 정보를 듣고 나서 "확신할 수 없다"고 말을 바꿉니다. 새로운 정보에 따라 생각을
+    바꾸는 이 흐름이 ⑤와 정확히 일치합니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">2</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">영영풀이에 해당하는 단어가 쓰인 문장</div><span class="tag green">어휘</span></div>
+    <div class="answer-line"><span class="answer-badge">⑤</span> The workers set up the equipment before the concert.</div>
+    <p class="qexp">"to prepare or arrange something for use"는 "사용할 수 있도록
+    준비하다·설치하다"라는 뜻으로, set up(설치하다)의 정의와 정확히 일치합니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">3</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">어법상 옳은 문장의 개수</div><span class="tag rust">어법</span></div>
+    <div class="answer-line"><span class="answer-badge">②</span> 4개</div>
+    <p class="qexp">"The school built in 2012"(→was built), "The letter was send"(→was
+    sent), "Tom was opened the window"(→opened, 능동태여야 함)는 오류이며, 나머지
+    네 문장("was invited", "is spoken", "was chosen", "was surprised")은 수동태가
+    정확히 쓰였습니다. 옳은 문장은 4개입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">4</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">(A)에 들어갈 단어의 의미</div><span class="tag green">어휘</span></div>
+    <div class="answer-line"><span class="answer-badge">①</span> an answer to a problem</div>
+    <p class="qexp">타이핑 실수를 고칠 방법이 필요했던 Graham의 상황에서 (A)는 "해결책
+    (solution)"을 의미하므로, "문제에 대한 답"이라는 뜻의 ①이 정답입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">5</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">(B)의 이유로 가장 적절한 것</div><span class="tag purple">세부내용</span></div>
+    <div class="answer-line"><span class="answer-badge">②</span> She used white paint to correct her typing mistakes.</div>
+    <p class="qexp">아무도 눈치채지 못했다는 것은, 그녀가 흰색 페인트로 타이핑 실수를
+    감쪽같이 가렸기 때문입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">6</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">(A)가 지칭하는 것</div><span class="tag purple">지칭추론</span></div>
+    <div class="answer-line"><span class="answer-badge">③</span> the movie</div>
+    <p class="qexp">"we can catch (A)it"에서 it은 앞서 언급된 영화 "The Hero"를
+    가리킵니다.</p></div></div>
+  </div>
+
+  <div class="folio">003 — 문항 1~6</div>
+</section>
+
+<!-- ===== PAGE 4 : Q7-12 ===== -->
+<section class="page">
+  <div class="running"><span>불로중 2학년 영어 기출 분석</span><span>문항 7 — 12</span></div>
+  <div class="sec-head">
+    <div class="sec-no">Chapter 02</div>
+    <h2>지문 2면 · 자전거의 탄생과 짧은 대화문</h2>
+    <p class="desc">화산 폭발이 자전거 발명으로 이어진 이야기와, 날씨·행사 관련 짧은
+    대화문, 어휘 문항이 이어집니다.</p>
+  </div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">7</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">글의 내용을 한 문장으로 요약했을 때 가장 적절한 것</div><span class="tag blue">요약</span></div>
+    <div class="answer-line"><span class="answer-badge">④</span> A volcanic explosion led people to invent a new way of traveling.</div>
+    <p class="qexp">화산 폭발 → 식량난 → 말 도살 → 새 이동 수단 필요 → 자전거 발명이라는
+    인과 사슬 전체를 압축한 ④가 요약으로 가장 적절합니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">8</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">글의 내용을 통해 답할 수 없는 질문</div><span class="tag purple">세부내용</span></div>
+    <div class="answer-line"><span class="answer-badge">⑤</span> How did Karl von Drais get the idea for his bicycle?</div>
+    <p class="qexp">지문에는 페달 없이 발로 미는 방식으로 자전거가 움직였다는 설명은
+    있지만, Drais가 "어떻게 아이디어를 얻었는지"는 나와 있지 않습니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">9</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">빈칸에 들어갈 남자의 답변</div><span class="tag purple">대화문</span></div>
+    <div class="answer-line"><span class="answer-badge">②</span> The forecast predicts rain on Monday.</div>
+    <p class="qexp">"내일 비가 많이 올 것"이라는 남자의 첫 대답과 논리적으로 이어지려면,
+    일기예보가 월요일에 비를 예보한다는 ②가 자연스럽습니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">10</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">글의 흐름상 (A)에 들어갈 말</div><span class="tag purple">대화문</span></div>
+    <div class="answer-line"><span class="answer-badge">②</span> How about attending both classes?</div>
+    <p class="qexp">드론 수업과 AI 강연이 각각 토요일 오후·일요일 오전으로 겹치지 않는다는
+    사실이 이어지므로, "둘 다 참여하는 게 어때?"라는 제안이 자연스럽게 이어집니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">11</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">빈칸에 들어갈 말</div><span class="tag green">어휘</span></div>
+    <div class="answer-line"><span class="answer-badge">⑤</span> beloved</div>
+    <p class="qexp">전 세계 사람들의 마음을 움직인 영화라는 문맥이므로 "사랑받는
+    (beloved)"이 가장 적절합니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">12</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">밑줄 친 단어에 대한 설명으로 가장 적절한 것</div><span class="tag green">어휘</span></div>
+    <div class="answer-line"><span class="answer-badge">④</span> a detailed plan for achieving something or reaching a goal</div>
+    <p class="qexp">밑줄 친 단어 strategy(전략)의 정의로 "목표 달성을 위한 세부 계획"이
+    정확히 대응합니다.</p></div></div>
+  </div>
+
+  <div class="folio">004 — 문항 7~12</div>
+</section>
+
+<!-- ===== PAGE 5 : Q13-19 ===== -->
+<section class="page">
+  <div class="running"><span>불로중 2학년 영어 기출 분석</span><span>문항 13 — 19</span></div>
+  <div class="sec-head">
+    <div class="sec-no">Chapter 02</div>
+    <h2>지문 3면 · 웹캠의 탄생과 쇼핑 대화문</h2>
+    <p class="desc">커피포트 확인용으로 만들어진 첫 웹캠 이야기와, 기념품 가게·선물
+    고르기 대화문, 어법 오류 찾기 문항이 이어집니다.</p>
+  </div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">13</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">글의 흐름을 고려할 때 적절하지 않은 것</div><span class="tag rust">어휘적절성</span></div>
+    <div class="answer-line"><span class="answer-badge">④</span> (d) none of</div>
+    <p class="qexp">특수 소프트웨어 덕분에 연구자들이 "컴퓨터로 사진을 볼 수 있게 되었다"는
+    것이 웹캠 발명의 핵심인데, ⓓ"none of the researchers ... could see"는 이를
+    정반대로 뒤집는 표현이므로 적절하지 않습니다. "모든 연구자가 볼 수 있었다"는
+    의미가 되어야 합니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">14</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">글의 목적으로 가장 적절한 것</div><span class="tag blue">목적파악</span></div>
+    <div class="answer-line"><span class="answer-badge">③</span> to introduce the invention of the webcam</div>
+    <p class="qexp">커피포트를 확인하려던 연구자들의 필요가 어떻게 최초의 웹캠 발명으로
+    이어졌는지 소개하는 것이 글의 목적입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">15</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">단어들과 관계 깊은 장소</div><span class="tag green">어휘추론</span></div>
+    <div class="answer-line"><span class="answer-badge">⑤</span> Department store</div>
+    <p class="qexp">discount, price, receipt, salesperson, product는 모두 백화점·상점과
+    관련된 단어입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">16</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">Woman이 밑줄 친 말을 한 의도</div><span class="tag purple">화자의도</span></div>
+    <div class="answer-line"><span class="answer-badge">②</span> to show that the price of the key ring is cheap</div>
+    <p class="qexp">"It's only 5,000 won"이라는 말은 가격이 저렴하다는 것을 강조하기
+    위한 표현입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">17</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">(A), (B)에 들어갈 표현으로 옳게 짝지어진 것</div><span class="tag green">어휘</span></div>
+    <div class="answer-line"><span class="answer-badge">②</span> hold / fall</div>
+    <p class="qexp">"hold on"(잠깐 기다리다)과 "fall for"(~에 속아 넘어가다)가 문맥에
+    맞습니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">18</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">빈칸에 들어갈 말</div><span class="tag purple">대화문</span></div>
+    <div class="answer-line"><span class="answer-badge">③</span> can you show me something different?</div>
+    <p class="qexp">작은 가방 제안 이후 여성이 머리핀을 추천하는 흐름으로 보아, 소년이
+    "다른 것을 보여달라"고 요청했음을 알 수 있습니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">19</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">(A)~(E) 중 어법상 옳지 않은 것</div><span class="tag rust">어법</span></div>
+    <div class="answer-line"><span class="answer-badge">①</span> (A) If you ride the bus tomorrow, you sit in your seat.</div>
+    <p class="qexp">미래를 나타내는 조건절(if you ride the bus tomorrow)과 결합하는
+    주절은 단순현재가 아니라 "you should sit" 같은 표현이 되어야 자연스럽습니다.</p></div></div>
+  </div>
+
+  <div class="folio">005 — 문항 13~19</div>
+</section>
+
+<!-- ===== PAGE 6 : Q20-23 ===== -->
+<section class="page">
+  <div class="running"><span>불로중 2학년 영어 기출 분석</span><span>문항 20 — 23</span></div>
+  <div class="sec-head">
+    <div class="sec-no">Chapter 02</div>
+    <h2>지문 4면 · 세 가지 마케팅 심리 이야기</h2>
+    <p class="desc">한정판매(Hunger Marketing), 입소문(Viral Marketing), 닻 내림 효과
+    (Anchoring Effect)를 하나로 엮은 장문이 20~23번에 걸쳐 출제되었습니다.</p>
+  </div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">20</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">(A)의 주제로 가장 적절한 것</div><span class="tag blue">주제파악</span></div>
+    <div class="answer-line"><span class="answer-badge">④</span> Understanding marketing strategies to become a wise spender</div>
+    <p class="qexp">여러 마케팅 전략을 배우면 더 현명한 소비자가 될 수 있다는 것이
+    도입부의 핵심 주장입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">21</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">Hunger Marketing과 Viral Marketing의 공통점</div><span class="tag purple">비교추론</span></div>
+    <div class="answer-line"><span class="answer-badge">③</span> They affect people's feelings and make them want to buy products.</div>
+    <p class="qexp">두 전략 모두 소비자의 감정(조급함, 유행에 대한 욕구)을 자극해 구매
+    욕구를 불러일으킨다는 공통점이 있습니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">22</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">Anchoring Effect에 대한 설명으로 옳지 않은 것</div><span class="tag purple">내용불일치</span></div>
+    <div class="answer-line"><span class="answer-badge">④</span> It is about putting most of your allowance into the budget.</div>
+    <p class="qexp">닻 내림 효과는 "용돈을 예산에 집어넣는 것"이 아니라, 처음 제시된
+    가격이 이후 판단의 기준점(닻)이 되는 현상입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">23</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">글의 내용을 통해 답할 수 없는 질문</div><span class="tag purple">세부내용</span></div>
+    <div class="answer-line"><span class="answer-badge">②</span> How will Junho know when a similar sale begins?</div>
+    <p class="qexp">비슷한 세일을 곧 다시 보게 될 것이라는 언급은 있지만, "언제" 그
+    세일이 시작되는지 알 수 있는 방법은 지문에 나오지 않습니다.</p></div></div>
+  </div>
+
+  <div class="folio">006 — 문항 20~23</div>
+</section>
+
+<!-- ===== PAGE 7 : Q24-25 ===== -->
+<section class="page">
+  <div class="running"><span>불로중 2학년 영어 기출 분석</span><span>문항 24 — 25</span></div>
+  <div class="sec-head">
+    <div class="sec-no">Chapter 02</div>
+    <h2>지문 5면 · 대화 요약과 문장 결합</h2>
+    <p class="desc">기념품 가게 대화를 요약하는 문항과, 관계대명사를 이용해 두 문장을
+    하나로 결합하는 문항으로 시험이 마무리됩니다.</p>
+  </div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">24</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">대화를 가장 적절하게 요약한 것</div><span class="tag blue">요약</span></div>
+    <div class="answer-line"><span class="answer-badge">③</span> The girl is looking for a souvenir for her dad. At first, the man recommends the fan, but the girl doesn't want it. The next recommendation she gets is a gat and she likes it. She pays 50,000 won and buys two hats.</div>
+    <p class="qexp">부채를 먼저 추천받았지만 원하지 않았고, 이후 gat(전통 모자)을 추천받아
+    마음에 들어 했으며, 2개를 25,000원씩 총 50,000원에 구매했다는 사실을 모두
+    정확히 담은 ③이 요약으로 적절합니다. ⑤는 부채 가격을 30,000원이라 잘못
+    서술하고 있어 오답입니다.</p></div></div>
+  </div>
+  <div class="qdivider"></div>
+
+  <div class="qcard">
+    <div class="qhead"><div class="qnum">25</div><div class="qbody">
+    <div class="qtitle-row"><div class="qtopic">두 문장을 하나의 문장으로 만들 때 옳은 것</div><span class="tag rust">어법</span></div>
+    <div class="answer-line"><span class="answer-badge">②</span> Junho likes the new restaurant that sells Italian food such as pizza and spaghetti.</div>
+    <p class="qexp">선행사 restaurant(사물)를 받는 주격 관계대명사로는 that 또는 which를
+    써야 하며, 동사도 restaurant(단수)에 맞춰 sells가 되어야 합니다. ③은 who를
+    사물에 잘못 사용했고, ⑤는 동사 수일치(sell→sells)가 틀렸습니다.</p></div></div>
+  </div>
+
+  <div class="folio">007 — 문항 24~25</div>
+</section>
+
+</body>
+</html>
